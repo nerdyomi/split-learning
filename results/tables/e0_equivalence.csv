@@ -1,0 +1,7 @@
+mode,dataset,cut,max_abs_weight_diff
+vanilla,mnist,conv2,0.0
+ushaped,mnist,conv2,0.0
+splitfed,mnist,conv2,0.0
+fedavg,mnist,conv2,0.0
+vanilla,nslkdd,h2,0.0
+ushaped,nslkdd,h2,0.0

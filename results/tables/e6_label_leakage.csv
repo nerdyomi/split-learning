@@ -1,0 +1,3 @@
+dataset,classes,majority_class_baseline,leak_acc_untrained,leak_acc_trained,model_acc
+mnist,10,0.121,1.0,0.997,0.9753333333333334
+nslkdd,5,0.439,1.0,0.6535,0.7465844570617459
